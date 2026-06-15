@@ -1,0 +1,21 @@
+# Maven build output
+target/
+
+# Compiled class files
+*.class
+
+# Manual library folder (dependencies managed by Maven)
+lib/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
